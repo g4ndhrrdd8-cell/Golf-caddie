@@ -1,4 +1,4 @@
-const CACHE='golf-caddie-v11-1',ASSETS=['./','./index.html','./course.js?v=11','./engine.js?v=11','./terrain.js?v=11','./survey.js?v=11','./private-course.js?v=11','./app.js?v=11','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='golf-caddie-v15-1',ASSETS=['./','./index.html','./course.js?v=15','./engine.js?v=15','./terrain.js?v=15','./survey.js?v=15','./private-course.js?v=15','./app.js?v=15','./evo-reader.js?v=15','./course-library.js?v=15','./course-library-ui.js?v=15','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('golf-caddie-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;e.respondWith(e.request.mode==='navigate'?fetch(e.request).catch(()=>caches.match('./index.html')):caches.match(e.request).then(r=>r||fetch(e.request)))});

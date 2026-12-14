@@ -15,7 +15,7 @@ const rows=[
 ['straight','center',null,'both',false,'緩い上り。グリーン手前の両側の砂。'],
 ['right','center',null,'both',false,'ティーは上り、右ドッグ。曲がり角・終盤に砂。見通しを優先。'],
 ['straight','center',null,'both',false,'下りのPAR3。風とグリーン周囲の砂に注意。'],
-['left','left',null,'both',false,'距離のあるPAR4。公式はFW左側を推奨。終盤の砂に注意。'],
+['left','left',null,'both',false,'距離のあるPAR4。公式はFW左側を推奨。公式図ではティー付近に池、終盤に砂。池の位置は現地で確認。'],
 ['left','right',null,'both',false,'長いPAR5。第2打から左に曲がる。左内側へのショートカットより見通し。'],
 ['straight','center','both','right',true,'池越えのPAR3。水域の向こう側までのキャリーを確認。'],
 ['left','right',null,'both',false,'上りの左ドッグ。曲がり角までの着弾位置が重要。'],
